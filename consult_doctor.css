@@ -1,0 +1,233 @@
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+.hero-slider .swiper,
+.hero-slider .swiper-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-slider .swiper-slide img {
+  object-fit: cover;
+  filter: blur(4px);
+}
+
+.hero-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: white;
+  z-index: 2;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  color: #f0f0f0;
+  max-width: 80%;
+}
+
+.swiper-pagination-bullet {
+  background: white;
+  opacity: 0.6;
+  width: 12px;
+  height: 12px;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+/* consult dr  */
+.consult-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 50px 8%;
+  gap: 30px;
+}
+
+.consult-left {
+  flex: 1 1 450px;
+}
+
+.consult-right {
+  flex: 1 1 400px;
+  text-align: center;
+}
+
+.consult-right img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.highlight {
+  color: #2a2a72;
+  font-weight: bold;
+}
+
+.subtext {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.query-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.consult-btn {
+  background-color: #2a2a72;
+  color: #fff;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.consult-btn:hover {
+  background-color: #2a2a72;
+}
+
+.offer-card {
+  display: flex;
+  flex-wrap: wrap;
+  background: #f8f4ea;
+  border-radius: 8px;
+  border: 1px solid #e0dccc;
+  overflow: hidden;
+}
+
+.offer-left {
+  background-color: #d1e7c1;
+  padding: 20px;
+  flex: 1 1 180px;
+}
+
+.offer-left h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.offer-right {
+  flex: 2 1 300px;
+  padding: 15px 20px;
+  position: relative;
+}
+
+.offer-right p {
+  margin: 0;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.small {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.care-plan-btn {
+  background-color: #fff;
+  border: none;
+  color: #2a2a72;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 5px 10px;
+}
+
+@media (max-width: 768px) {
+  .consult-container {
+    flex-direction: column;
+    padding: 30px 5%;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .offer-card {
+    flex-direction: column;
+  }
+
+  .consult-btn {
+    width: 100%;
+  }
+
+  .care-plan-btn {
+    margin-top: 10px;
+  }
+}
+/* specialist dr   */
+  .specialist-section {
+      background-color: #f5f5f5;
+      padding: 40px 20px;
+    }
+
+    .specialist-title {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 30px;
+    }
+
+    .doctor-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+      text-align: center;
+      padding: 15px;
+      height: 100%;
+    }
+
+    .doctor-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .doctor-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .doctor-name {
+      font-size: 1rem;
+      font-weight: 500;
+    }
